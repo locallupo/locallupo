@@ -1,20 +1,37 @@
-# Hi, I'm locallupo!
+![locallupo](https://readmes.pages.dev/text/say/locallupo/wave/mono/color-8e6cdf/size-96/sparkles)
 
-## 💫 About Me:
-I'm a STEM student and Aspiring to be a Mechatronics Engineer
+> [!CAUTION]
+> I am super duper cool
 
-I'm a Minecraft Mod developer, best known for [Whispering Spirits](https://www.curseforge.com/minecraft/mc-mods/whispering-spirits)
+![About Me!](https://readmes.pages.dev/text/say/About%20Me!/typing/mono/color-8e6cdf/size-40/sparkles)
+
+**Hey I'm locallupo, or Daniel if you prefer!**
+
+I'm a STEM student and aspiring to be a Mechatronics engineer.
+
+In my free time I'm a Minecraft Mod developer, best known for creating Whispering Spirits (4.7 million downloads across Curseforge and Modrinth).
+
+I'm also beginning to work on engineering cosplay props using my knowledge of electronics and 3D modelling
+
+![Projects!](https://readmes.pages.dev/text/say/Projects!/typing/mono/color-8e6cdf/size-40/sparkles)
+
+### Burrow Pet Environment Monitor
+
+[INFORMATION SOON]
+
+### PS2-DC
+
+[INFORMATION SOON]
 
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/Rgg3aYZ5uj) [![Instagram](	https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/locallupo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daniel-jacob-9672072b6) [![TikTok](	https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@locallupo) [![Twitch](	https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/local_lupo) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@UCxbUBbivKZ_ExY2_0VSXzdg) [![Orcid](https://img.shields.io/badge/orcid-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3612-1436) 
+![Cosplay!](https://readmes.pages.dev/text/say/Cosplay!/typing/mono/color-8e6cdf/size-40/sparkles)
 
+[INFORMATION COMING SOON 😉]
 
-# 💻 Tech Stack:
-![Espressif](https://img.shields.io/badge/espressif-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+Planned cosplays:
 
-  ## 💰 You can help me by Donating
-  [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/DanielJacob) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/danielpjacob) 
+### Hiro + Zero Two (DITF)
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Katana Man (CSM)
+
+### Chainsaw Man (CSM)
